@@ -17,24 +17,26 @@
 
   <nav class="navbar bg-body-tertiary fixed-top">
     <div class="container-fluid">
-      <img src="public/logo.svg" width="50" height="50">
-      <a class="navbar-brand" div class="text-align: left" href="#">SOŠ Digital</a>
+      <a class="navbar-brand" div class="text-align: left" href="#">
+        <img src="public/logo.svg" width="40" height="40" alt="logo sos Digital">
+        <span class="fw-bold">SOŠ Digital</span>
+      </a>
       <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar"
         aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
         <span class="navbar-toggler-icon"></span>
       </button>
       <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
         <div class="offcanvas-header">
-          <h5 class="offcanvas-title" id="offcanvasNavbarLabel">Offcanvas</h5>
+          <h5 class="offcanvas-title" id="offcanvasNavbarLabel"></h5>
           <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
         </div>
         <div class="offcanvas-body">
           <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
             <li class="nav-item">
-              <a class="nav-link active" aria-current="page" href="#">Home</a>
+              <a class="nav-link active" aria-current="page" href="#novinky">Novinky</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="#">Link</a>
+              <a class="nav-link" href="#obory">Obory</a>
             </li>
             <li class="nav-item dropdown">
               <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
@@ -52,17 +54,17 @@
             </li>
           </ul>
           <form class="d-flex mt-3" role="search">
-            <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
-            <button class="btn btn-outline-success" type="submit">Search</button>
+            <input class="form-control me-2" type="search" placeholder="Hledat.." aria-label="Search" />
+            <button class="btn btn-outline-success" type="submit">Hledat</button>
           </form>
         </div>
       </div>
     </div>
   </nav> Bootstrap –
   <p>fiktivní ukázkový web</p>
-  <h1>Střední odborná škola Digital</h1>
-  <p>Moderní vzdělávání v IT, designu a digitálních médiích.<br />
-    Studujte u nás, jsme vaše jednička!</p>
+  <h1 class="h1 mb-3 p-3">Střední odborná škola Digital</h1>
+  <p class="p-3">Moderní vzdělávání v IT, designu a digitálních médiích.<br />
+    Studujte u nás, jsme vaše <em>jednička</em>!</p>
   <div class="container-sm">
     <div class="row">
       <div class="col-6"><button class="btn btn-primary w-100">Studijní obory</button>
@@ -91,8 +93,8 @@
     <img src="public/hero-image.webp" class="rounded" height="420" width="540">
   </div>
 
-  <h3>Studijní obory</h3>
-  <div class="list-group">
+  <h3 class="p-3">Studijní obory</h3>
+  <div class="list-group p-3">
     <a href="#" class="list-group-item list-group-item-action" aria-current="true">
       <div class="d-flex w-100 justify-content-between">
         <h5 class="mb-1"><b>Fotografie</b></h5>
@@ -116,9 +118,9 @@
     </a>
   </div>
 
-  <nav class="navbar bg-body-tertiary">
+  <nav class="navbar bg-body-tertiary p-3">
     <div class="container-fluid">
-      <a class="navbar-brand">Novinky</a>
+      <a class="navbar-brand ">Novinky</a>
       <form class="d-flex" role="search">
         <input class="form-control me-2" type="search" placeholder="Hledat..." aria-label="Search" />
         <button class="btn btn-outline-success" type="submit">Hledat</button>
@@ -229,13 +231,13 @@
   </div>
 </div>
 
-  <h7>Galerie</h7>
-  <p>Ukázka použití komponenty Carousel. Obrázky mají nastavenou šířku <br/>
+  <h7 class="h1 p-3">Galerie</h7>
+  <p class="p-3">Ukázka použití komponenty Carousel. Obrázky mají nastavenou šířku <br/>
     (width) a výšku (height) tak, aby obrázek mohl  zabírat prostor ještě <br/>
     před jeho plným načtením, a tím se zmírnily posuny obsahu <br/>
     (Cumulative layout shifts – CLS).</p>
-    <img src="public/aula.webp" height="480" width="580">
-  <h7>Časté dotazy</h7>
+    <img src="public/aula.webp" height="480" width="550" class="p-3">
+  <h7 class="h1 p-3">Časté dotazy</h7>
   <div class="accordion" id="accordionExample">
   <div class="accordion-item">
     <h2 class="accordion-header">
@@ -283,7 +285,7 @@
     <a href="#" class="btn btn-light">Vyplnit přihlášku</a>
   </div>
 </div>
-    <h7>Kontakt</h7>
+    <h7 class="h1">Kontakt</h7>
 <div class="card p-3">
   <h5 class="card-title">Napište nám</h5>
   <form>
@@ -360,7 +362,7 @@
         <h6>Navigace</h6>
         <ul class="list-unstyled">
           <li><a href="#" class="text-light">Domů</a></li>
-          <li><a href="#" class="text-light">Obory</a></li>
+          <li><a href="#Studijní obory" class="text-light">Obory</a></li>
           <li><a href="#" class="text-light">Novinky</a></li>
           <li><a href="#" class="text-light">Kontakt</a></li>
         </ul>
